@@ -1,6 +1,6 @@
 let unfavoriteDrink1 = "Anggur Merah";
 let unfavoriteDrink2 = "Espresso";
-let unfavoriteDrink3 = "Jahe Hangat";
+let unfavoriteDrink3 = "Jahe Panas";
 let unfavoriteDrink4 = "Soda";
 let unfavoriteDrink5 = "Jamu Pahit";
 
