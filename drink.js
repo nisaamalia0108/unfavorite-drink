@@ -1,7 +1,7 @@
 let unfavoriteDrink1 = "Anggur Merah";
 let unfavoriteDrink2 = "Espresso";
 let unfavoriteDrink3 = "Jahe Hangat";
-let unfavoriteDrink4 = "Soda";
+let unfavoriteDrink4 = "Soda Gembira";
 let unfavoriteDrink5 = "Jamu Pahit";
 
 console.log("Daftar Minuman Tidak Favorit:");
